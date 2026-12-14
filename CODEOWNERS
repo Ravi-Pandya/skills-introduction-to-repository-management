@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Ravi-Pandya
+/src/backend/database.py      @Ravi-Pandya
+/src/backend/routers/auth.py  @Ravi-Pandya
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Ravi-Pandya
